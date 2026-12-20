@@ -15,25 +15,23 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<a class="menu-btn" href="#menu" aria-label="Open menu"><span></span><span></span><span></span></a>
-<span id="close"></span>
-<aside class="sidebar" id="menu">
-  <a class="sidebar__close" href="#close" aria-label="Close menu">&times;</a>
-  <a class="brand" href="#top" aria-label="DriveThruData home">
-    <img src="logo-transparent.png" alt="">
-    <span class="brand__text"><span class="brand__name">DriveThru<b>Data</b></span><span class="brand__tag">Pioneer in AI &amp; Data Management Consulting</span></span>
-  </a>
-  <nav class="sidebar__nav" aria-label="Sections"><a href="#solutions">Solutions</a><a href="#platforms">Platforms</a><a href="#industries">Industries</a><a href="#about">About</a><a href="#careers">Careers</a><a href="#contact">Contact</a></nav>
-  <a class="btn btn--light sidebar__cta" href="#contact">Talk to us</a>
-</aside>
-<a class="backdrop" href="#close" tabindex="-1" aria-hidden="true"></a>
+<input type="checkbox" id="nav-off" class="nav-off" aria-label="Hide or show the navigation bar">
+<nav class="topnav" aria-label="Sections">
+  <div class="topnav__links"><a class="spy spy--solutions" href="#solutions">Solutions</a><a class="spy spy--platforms" href="#platforms">Platforms</a><a class="spy spy--industries" href="#industries">Industries</a><a class="spy spy--about" href="#about">About</a><a class="spy spy--careers" href="#careers">Careers</a><a class="spy spy--contact" href="#contact">Contact</a></div>
+  <label for="nav-off" class="topnav__hide" title="Hide navigation"><span aria-hidden="true">&times;</span><span class="sr-only">Hide navigation</span></label>
+</nav>
+<label for="nav-off" class="navrevive" title="Show navigation"><span></span><span></span><span></span><span class="sr-only">Show navigation</span></label>
 
 <main id="main">
   <header class="hero" id="top">
     <div class="hero__inner">
-      <img class="hero__logo" src="logo-transparent.png" alt="DriveThruData logo" width="627" height="568">
-      <h1 class="hero__name">DriveThru<b>Data</b></h1>
-      <p class="hero__tagline">Pioneer in AI &amp; Data Management Consulting</p>
+      <div class="hero__brand">
+        <img class="hero__logo" src="logo-transparent.png" alt="DriveThruData logo" width="627" height="568">
+        <div class="hero__text">
+          <h1 class="hero__name">DriveThru<b>Data</b></h1>
+          <p class="hero__tagline">Pioneer in AI &amp; Data Management Consulting</p>
+        </div>
+      </div>
       <a class="hero__more" href="#solutions" aria-label="Scroll to solutions"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
     </div>
   </header>
